@@ -1,0 +1,3 @@
+cohort,bookings,canceled_bookings,cancellation_rate_pct,revenue_at_risk,share_of_bookings_pct
+All other cleaned bookings,102611,35967,35.05,13035047.02,86.08
+High-risk cohort,16597,8231,49.59,3686790.1,13.92

@@ -1,0 +1,3 @@
+prior_cancellation_flag,bookings,canceled_bookings,cancellation_rate_pct,revenue_at_risk
+No prior cancellation,112729,38258,33.94,15379793.24
+Prior cancellation,6479,5940,91.68,1342043.88
