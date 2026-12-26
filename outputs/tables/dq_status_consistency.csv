@@ -1,0 +1,4 @@
+is_canceled,reservation_status,bookings
+0,Check-Out,75166
+1,Canceled,43017
+1,No-Show,1207
