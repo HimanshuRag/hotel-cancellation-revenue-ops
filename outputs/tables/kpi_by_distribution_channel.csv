@@ -1,0 +1,6 @@
+distribution_channel,bookings,canceled_bookings,cancellation_rate_pct,revenue_at_risk
+TA/TO,97749,40135,41.06,15281172.5
+Direct,14610,2555,17.49,1140859.12
+Corporate,6651,1467,22.06,286208.54
+GDS,193,37,19.17,12989.46
+Undefined,5,4,80.0,607.5

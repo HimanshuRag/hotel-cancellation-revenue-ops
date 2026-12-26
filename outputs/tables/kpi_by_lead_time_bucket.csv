@@ -1,0 +1,13 @@
+lead_time_bucket,bucket_order,hotel,bookings,canceled_bookings,cancellation_rate_pct,revenue_at_risk
+0-7,1,City Hotel,10703,1304,12.18,351464.39
+0-7,1,Resort Hotel,8932,581,6.5,97960.54
+8-30,2,City Hotel,12541,3880,30.94,1482356.34
+8-30,2,Resort Hotel,6404,1403,21.91,563440.73
+31-90,3,City Hotel,20775,8299,39.95,2880764.23
+31-90,3,Resort Hotel,8753,2841,32.46,1440398.55
+91-180,4,City Hotel,18206,8744,48.03,3247711.43
+91-180,4,Resort Hotel,8214,3075,37.44,1882457.91
+181-365,5,City Hotel,14234,8929,62.73,2624665.47
+181-365,5,Resort Hotel,7299,3013,41.28,1794781.76
+366+,6,City Hotel,2703,1922,71.11,292697.92
+366+,6,Resort Hotel,444,207,46.62,63137.85

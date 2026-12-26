@@ -1,0 +1,5 @@
+customer_type,bookings,canceled_bookings,cancellation_rate_pct,revenue_at_risk
+Transient,89475,36493,40.79,14861066.96
+Contract,4072,1262,30.99,354160.62
+Transient-Party,25087,6385,25.45,1489284.35
+Group,574,58,10.1,17325.19
