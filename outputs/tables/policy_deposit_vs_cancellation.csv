@@ -1,0 +1,7 @@
+deposit_type,hotel,bookings,canceled_bookings,cancellation_rate_pct,revenue_at_risk,realized_revenue
+No Deposit,City Hotel,66275,20221,30.51,7708165.82,14378535.23
+No Deposit,Resort Hotel,38185,9448,24.74,5394736.1,11562343.72
+Non Refund,City Hotel,12867,12843,99.81,3160872.84,5983.02
+Non Refund,Resort Hotel,1719,1650,95.99,438064.19,11126.85
+Refundable,City Hotel,20,14,70.0,10621.12,823.75
+Refundable,Resort Hotel,142,22,15.49,9377.05,28163.46
