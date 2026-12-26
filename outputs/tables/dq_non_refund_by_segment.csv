@@ -1,0 +1,19 @@
+hotel,market_segment,distribution_channel,bookings,canceled,cancellation_rate_pct
+City Hotel,Groups,TA/TO,7504,7504,100.0
+City Hotel,Offline TA/TO,TA/TO,4850,4849,99.98
+Resort Hotel,Groups,TA/TO,1026,979,95.42
+Resort Hotel,Groups,Direct,254,250,98.43
+City Hotel,Corporate,Corporate,236,221,93.64
+Resort Hotel,Groups,Corporate,232,225,96.98
+Resort Hotel,Offline TA/TO,TA/TO,151,149,98.68
+City Hotel,Groups,Direct,120,117,97.5
+City Hotel,Corporate,TA/TO,73,73,100.0
+City Hotel,Groups,Corporate,36,35,97.22
+Resort Hotel,Online TA,TA/TO,30,29,96.67
+Resort Hotel,Corporate,Corporate,20,13,65.0
+City Hotel,Direct,Direct,18,16,88.89
+City Hotel,Online TA,TA/TO,17,15,88.24
+City Hotel,Online TA,Corporate,9,9,100.0
+City Hotel,Offline TA/TO,Corporate,5,5,100.0
+Resort Hotel,Corporate,Direct,5,5,100.0
+Resort Hotel,Direct,Direct,1,0,0.0
