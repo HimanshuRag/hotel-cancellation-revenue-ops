@@ -1,0 +1,4 @@
+special_request_band,bookings,canceled_bookings,cancellation_rate_pct,revenue_at_risk
+0 requests,70199,33533,47.77,11517947.67
+1 request,33183,7316,22.05,3535286.88
+2+ requests,15826,3349,21.16,1668602.57
