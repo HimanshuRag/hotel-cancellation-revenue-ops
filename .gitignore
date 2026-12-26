@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/hotels.csv
+data/*.sqlite
+*.db
+.DS_Store
+*.tmp
+*.temp
+tmp/
+temp/
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
