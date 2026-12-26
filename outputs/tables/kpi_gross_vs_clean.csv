@@ -1,0 +1,3 @@
+scope,bookings,canceled_bookings,cancellation_rate_pct,booked_revenue,revenue_at_risk,realized_revenue
+gross,119390,44224,37.04,42723497.53,16727237.12,25996260.41
+cleaned,119208,44198,37.08,42708813.15,16721837.12,25986976.03
